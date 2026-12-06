@@ -297,6 +297,32 @@
     .cursor{ animation:none; }
   }
 </style>
+<style id="fotra-enotno">
+/* === FOTRA enotni slog podstrani (po zgledu foodforest.fotra.net) ===
+   Enaka glava povsod (ime, opis, home/e-pošta/SI-EN), razmejna črta od roba
+   do roba, vsebina v stolpcu do 900 px, naslovi razdelkov kot cian bloki,
+   večje besedilo in gumbi cian/rumeni. */
+:root{ --maxw:900px; }
+html::before{ content:""; position:fixed; inset:0; pointer-events:none; z-index:940;
+  background:repeating-linear-gradient(to bottom, rgba(0,0,0,0.18) 0px, rgba(0,0,0,0.18) 1px, transparent 1px, transparent 3px); }
+.titlebar{ text-align:center; border-bottom:2px solid var(--cyan-dim) !important; }
+.titlebar .ascii-title{ font-size:clamp(2.2rem,9vw,3.2rem) !important; line-height:1; letter-spacing:.12em; color:var(--yellow); text-shadow:0 0 6px rgba(255,255,85,0.5); margin:0 0 .35rem; }
+.titlebar .sub{ font-size:clamp(1rem,3vw,1.2rem) !important; color:var(--cyan); letter-spacing:.08em; margin:0; }
+.titlebar .titlebar-controls{ display:flex; align-items:center; justify-content:center; gap:4px; margin-top:.9rem; }
+.titlebar .icon-links{ display:inline-flex; gap:14px; }
+.titlebar .icon-links a svg{ width:22px; height:22px; }
+.titlebar .lang-btn{ font-size:clamp(.95rem,3vw,1.15rem); padding:.2rem .6rem; }
+.titlebar nav, .titlebar .nav, .titlebar .menu{ font-size:clamp(1rem,3vw,1.2rem); }
+main h2, section h2, .section h2{ font-weight:400; font-size:clamp(1.4rem,4.5vw,1.7rem) !important; line-height:1.2; color:var(--black) !important;
+  background:var(--cyan); display:inline-block; padding:0 .5rem; text-shadow:none !important; letter-spacing:.02em; margin:1.6rem 0 .7rem; }
+main p, main li, section p, section li{ font-size:clamp(1.15rem,3.6vw,1.35rem); line-height:1.3; }
+.btn, .btn-primary, .btn-ghost{ border-radius:0; font-family:'VT323', monospace; font-size:1.3rem; }
+.btn-ghost, .btn:not(.btn-primary){ background:var(--cyan); color:var(--black); border-color:var(--cyan); }
+.btn-primary{ background:var(--yellow); color:var(--black); border-color:var(--yellow); }
+.btn:hover, .btn-ghost:hover, .btn-primary:hover{ background:var(--yellow); color:var(--black); border-color:var(--yellow); }
+.eyebrow{ display:flex !important; }
+.section-head.center .eyebrow, .center .eyebrow{ justify-content:center; }
+</style>
 </head>
 <body>
 
